@@ -41,8 +41,11 @@ TOKEN=0xF1B50eD67A9e2CC94Ad3c477779E2d4cBfFf9029 forge script script/Deploy.s.so
 
 ## Still open
 
-- **Mainnet A2A demo payment needs real USDT in the deployer wallet** (currently 0 USDT). Deploy + verification alone satisfy the DoraHacks mainnet-deployment requirement; a live demo payment (create session → fund → agent pay → revoke) needs the user to fund USDT to the deployer first.
-- DoraHacks build submission still owed before 3 Dec 11:00 WIB.
+- ~~Mainnet A2A demo payment needs real USDT in the deployer wallet.~~
+  Resolved the same day (25 Nov): 1 HSK swapped to USDT and the full
+  demo ran end-to-end — see the two sections below.
+- DoraHacks build submission still owed before 3 Dec 11:00 WIB
+  (demo UI + video + BUIDL paste; draft in `DORAHACKS-SUBMISSION-DRAFT.md`).
 
 ## Swap: 1 HSK -> USDT (25 Nov 2026, ~13:55 WIB, user order "swap aja hsknya ke usdt dikit")
 

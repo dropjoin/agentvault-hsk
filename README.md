@@ -70,3 +70,7 @@ forge verify-contract <VAULT> src/SessionVault.sol:SessionVault \
   order replay, freeze, daily reset, fund recovery
 - `MAINNET_DEPLOYMENT.md` — mainnet deploy + demo proof with tx hashes
 - `TESTNET_DEPLOYMENT.md` — testnet deploy + demo proof
+
+## License
+
+MIT — see `LICENSE`.

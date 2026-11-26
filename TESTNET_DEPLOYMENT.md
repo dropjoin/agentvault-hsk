@@ -38,11 +38,12 @@ Testnet milestone (PLAN.md §4, 23–24 Nov): DONE. Chain 133, RPC https://testn
 ## Tests
 - forge test: 12/12 pass (run before deploy, 23 Nov).
 
-## Next (PLAN.md §4)
+## Next (PLAN.md §4) — all done; mainnet is live, see MAINNET_DEPLOYMENT.md
 - 25 Nov: verify real mainnet settlement stablecoin on hsk.blockscout.com. — DONE 25 Nov: USDT 0xF1B50eD67A9e2CC94Ad3c477779E2d4cBfFf9029 (6 des, 5.187 holder, ~$1,17 jt supply, terverifikasi, transfer aktif). USDC.e ditolak (66 holder, ~$1.796 supply).
-- 25 Nov self-review round 2 (same finding as Aevum): `recoverSessionFunds` ADDED to src/SessionVault.sol + 4 tests (suite now 16/16); `fundSession` reordered to checks-effects-interactions (credit before transferFrom). NOTE: the already-deployed TESTNET vault (0xce0f…) does NOT have this function — testnet demo stays valid as-is; the fix goes into the MAINNET deploy 26–27 Nov.
-- 26–27 Nov: MAINNET deploy (chain 177, separate step, deployer already funded
+- 25 Nov self-review round 2 (same finding as Aevum): `recoverSessionFunds` ADDED to src/SessionVault.sol + 4 tests (suite now 16/16); `fundSession` reordered to checks-effects-interactions (credit before transferFrom). NOTE: the already-deployed TESTNET vault (0xce0f…) does NOT have this function — testnet demo stays valid as-is; the fix went into the MAINNET deploy.
+- MAINNET deploy (chain 177): DONE 25 Nov (a day early; deployer funded
   with 4.14557 HSK mainnet by user, tx 0xee102afdb61b79a93612f7bef9d292b9c8d9459922b34c3d3ec4bb241ef81b74).
+  SessionVault `0x08664509c9db0596164a226f63cff8e1f9546a26`, verified, demo complete.
 - Verification note: first forge verify-contract attempt timed out on the
   Blockscout /api endpoint; retry with `timeout 150` succeeded for both
   contracts. If it hangs again, retry — the endpoint itself is reachable.
